@@ -125,7 +125,7 @@ features/game/GameHud.tsx
 
 ------------------------------------------------------------------------
 
-## 4.4 Archive()
+## 4.4 Archive
 
 - `features/archive/ArchivePanel.tsx`
 
