@@ -3,6 +3,8 @@
 **Project:** Stella's Archive\
 **Date:** 2024-03-14
 
+<img width="1040" alt="image" src="https://github.com/user-attachments/assets/e7584493-87d6-4680-a6bf-7f7f8f0f482b" />
+
 ------------------------------------------------------------------------
 
 # 1) Initial Setup and Base Structure
@@ -81,8 +83,9 @@ features/game/GameHud.tsx
 ## 4.1 Missions
 
 - `features/missions/MissionsModal.tsx`
-- Test:
-    - `features/missions/__tests__/missionsModal.test.tsx`
+
+  <img width="800" alt="image" src="https://github.com/user-attachments/assets/5210b540-34da-4ed3-9133-86e60438807e" />
+
 - Implemented:
     - Daily mission completion conditions
     - Reward button behavior
@@ -92,24 +95,45 @@ features/game/GameHud.tsx
 
 ## 4.2 Observation
 
-- `features/observer/ObserverPanel.tsx`
-- `features/observer/ObserverTargetModal.tsx`
+- `features/observer/ObserverPanel.tsx`  
+
+  <img width="675" height="886" alt="image" src="https://github.com/user-attachments/assets/710897f6-c92d-4cdb-8aa5-5989d57b13aa" />
+
+- `features/observer/ObserverTargetModal.tsx`  
+  
+  <img width="927" height="370" alt="image" src="https://github.com/user-attachments/assets/5215d783-b349-4364-9f70-d8a734e0bc42" />
+
 
 ------------------------------------------------------------------------
 
 ## 4.3 Research Target Details
 
 - `features/roster/ActiveCreaturePanel.tsx`
+
+  <img width="504" height="438" alt="image" src="https://github.com/user-attachments/assets/77a30e1d-d7b0-43b3-99cd-de8f1545aef7" />
+
 - `features/roster/CreatureDetailsModal.tsx`
+
+  <img width="938" height="763" alt="image" src="https://github.com/user-attachments/assets/d25a65ee-3a57-4ba2-ac04-ea458a42573d" />
+
 - `features/roster/RosterPanel.tsx`
 - `features/roster/RosterModal.tsx`
 
+  <img width="922" height="587" alt="image" src="https://github.com/user-attachments/assets/961b4eb8-aaaa-41cb-b533-936ea2fda98a" />
+
+
+
 ------------------------------------------------------------------------
 
-## 4.4 Archive
+## 4.4 Archive()
 
 - `features/archive/ArchivePanel.tsx`
+
+  <img width="506" height="225" alt="image" src="https://github.com/user-attachments/assets/517a1b7f-b73d-4925-8b83-4c16f0689dba" />
+
 - `features/archive/ArchiveModal.tsx`
+
+  <img width="920" height="275" alt="image" src="https://github.com/user-attachments/assets/6e950502-f6c5-4724-8f6e-a3c576980366" />
 
 ------------------------------------------------------------------------
 
@@ -117,16 +141,19 @@ features/game/GameHud.tsx
 
 - `features/research/ResearchLogPanel.tsx`
 
+  <img width="503" height="341" alt="image" src="https://github.com/user-attachments/assets/585c9b97-fe4a-41e5-ad5f-34036480a98d" />
+
 ------------------------------------------------------------------------
 
 # 5) Game HUD / Popup UX Refinement
 
-- **Entry popup**
-    - Displays a game state briefing
-- **Mission / signal state UI**
+- **Entry popup**: Mission / signal state UI
     - Status badges
     - Completion indicators
     - Button enable / disable states
+
+    <img width="384" height="627" alt="image" src="https://github.com/user-attachments/assets/8f924f34-a409-4f00-a67e-0228b6d67650" />
+
 - **Accessibility improvements**
     - Button labels
     - `aria-label` usage
@@ -147,6 +174,8 @@ features/game/GameHud.tsx
 - Engine tests
 - `GameHud` tests
 - UI component tests
+
+<img width="1020" height="328" alt="image" src="https://github.com/user-attachments/assets/ecca4e10-6394-4257-880e-29b6f353e55e" />
 
 ------------------------------------------------------------------------
 
