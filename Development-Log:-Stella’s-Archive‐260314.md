@@ -97,11 +97,11 @@ features/game/GameHud.tsx
 
 - `features/observer/ObserverPanel.tsx`  
 
-  <img width="675" height="886" alt="image" src="https://github.com/user-attachments/assets/710897f6-c92d-4cdb-8aa5-5989d57b13aa" />
+  <img width="675" alt="image" src="https://github.com/user-attachments/assets/710897f6-c92d-4cdb-8aa5-5989d57b13aa" />
 
 - `features/observer/ObserverTargetModal.tsx`  
   
-  <img width="927" height="370" alt="image" src="https://github.com/user-attachments/assets/5215d783-b349-4364-9f70-d8a734e0bc42" />
+  <img width="927" alt="image" src="https://github.com/user-attachments/assets/5215d783-b349-4364-9f70-d8a734e0bc42" />
 
 
 ------------------------------------------------------------------------
@@ -110,16 +110,16 @@ features/game/GameHud.tsx
 
 - `features/roster/ActiveCreaturePanel.tsx`
 
-  <img width="504" height="438" alt="image" src="https://github.com/user-attachments/assets/77a30e1d-d7b0-43b3-99cd-de8f1545aef7" />
+  <img width="504" alt="image" src="https://github.com/user-attachments/assets/77a30e1d-d7b0-43b3-99cd-de8f1545aef7" />
 
 - `features/roster/CreatureDetailsModal.tsx`
 
-  <img width="938" height="763" alt="image" src="https://github.com/user-attachments/assets/d25a65ee-3a57-4ba2-ac04-ea458a42573d" />
+  <img width="938" alt="image" src="https://github.com/user-attachments/assets/d25a65ee-3a57-4ba2-ac04-ea458a42573d" />
 
 - `features/roster/RosterPanel.tsx`
 - `features/roster/RosterModal.tsx`
 
-  <img width="922" height="587" alt="image" src="https://github.com/user-attachments/assets/961b4eb8-aaaa-41cb-b533-936ea2fda98a" />
+  <img width="922" alt="image" src="https://github.com/user-attachments/assets/961b4eb8-aaaa-41cb-b533-936ea2fda98a" />
 
 
 
@@ -129,11 +129,11 @@ features/game/GameHud.tsx
 
 - `features/archive/ArchivePanel.tsx`
 
-  <img width="506" height="225" alt="image" src="https://github.com/user-attachments/assets/517a1b7f-b73d-4925-8b83-4c16f0689dba" />
+  <img width="506" alt="image" src="https://github.com/user-attachments/assets/517a1b7f-b73d-4925-8b83-4c16f0689dba" />
 
 - `features/archive/ArchiveModal.tsx`
 
-  <img width="920" height="275" alt="image" src="https://github.com/user-attachments/assets/6e950502-f6c5-4724-8f6e-a3c576980366" />
+  <img width="920" alt="image" src="https://github.com/user-attachments/assets/6e950502-f6c5-4724-8f6e-a3c576980366" />
 
 ------------------------------------------------------------------------
 
@@ -141,7 +141,7 @@ features/game/GameHud.tsx
 
 - `features/research/ResearchLogPanel.tsx`
 
-  <img width="503" height="341" alt="image" src="https://github.com/user-attachments/assets/585c9b97-fe4a-41e5-ad5f-34036480a98d" />
+  <img width="503" alt="image" src="https://github.com/user-attachments/assets/585c9b97-fe4a-41e5-ad5f-34036480a98d" />
 
 ------------------------------------------------------------------------
 
@@ -152,7 +152,7 @@ features/game/GameHud.tsx
     - Completion indicators
     - Button enable / disable states
 
-    <img width="384" height="627" alt="image" src="https://github.com/user-attachments/assets/8f924f34-a409-4f00-a67e-0228b6d67650" />
+    <img width="384" alt="image" src="https://github.com/user-attachments/assets/8f924f34-a409-4f00-a67e-0228b6d67650" />
 
 - **Accessibility improvements**
     - Button labels
@@ -175,7 +175,7 @@ features/game/GameHud.tsx
 - `GameHud` tests
 - UI component tests
 
-<img width="1020" height="328" alt="image" src="https://github.com/user-attachments/assets/ecca4e10-6394-4257-880e-29b6f353e55e" />
+<img width="1020" alt="image" src="https://github.com/user-attachments/assets/ecca4e10-6394-4257-880e-29b6f353e55e" />
 
 ------------------------------------------------------------------------
 
