@@ -1,7 +1,8 @@
 # Development Log
 
 **Project:** Stella's Archive\
-**Date:** 2026-03-14
+**Date:** 2026-03-14  
+**Version:** 0.0.1
 
 <img width="1040" alt="image" src="https://github.com/user-attachments/assets/e7584493-87d6-4680-a6bf-7f7f8f0f482b" />
 
