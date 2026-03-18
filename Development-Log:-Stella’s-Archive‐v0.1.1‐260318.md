@@ -4,6 +4,8 @@
 **Date**: 2026-03-16 ~ 2026-03-18\
 **Version**: `0.1.1`  
 
+https://github.com/user-attachments/assets/b1b2d2f7-516d-4f57-8804-6cff110d57d8
+
 ------------------------------------------------------------------------
 
 ## 0) Summary
@@ -36,14 +38,15 @@ The main goal was to prioritize key game information in a clearer flow (observe 
   - core sphere
   - rings/shell
   - ambient glow
+  - pixelate & size transform animation
 - Tuned lighting, emissive, shadow, and alpha values to prioritize readability over excessive glow.
 - Add use interactions (Drag and drop, Spring transition, move back to center, rotate on mouse drag)
 
 ### development: this way to Refinement =>
-<img width="300" src="https://github.com/user-attachments/assets/79986964-62fa-4483-b1a9-1f8d3d30598f" >
-<img width="300" src="https://github.com/user-attachments/assets/6f811a4e-41ad-47a3-ace6-5ced86c71bf3" >
-<img width="300" src="https://github.com/user-attachments/assets/32d42def-75ba-40eb-acd9-2f19d5664f1a" >
-<img width="300" src="https://github.com/user-attachments/assets/91ddf75d-b25f-4d94-94c0-ce58471060f4" >
+<img width="240" src="https://github.com/user-attachments/assets/79986964-62fa-4483-b1a9-1f8d3d30598f" >
+<img width="240" src="https://github.com/user-attachments/assets/6f811a4e-41ad-47a3-ace6-5ced86c71bf3" >
+<img width="240" src="https://github.com/user-attachments/assets/32d42def-75ba-40eb-acd9-2f19d5664f1a" >
+<img width="240" src="https://github.com/user-attachments/assets/91ddf75d-b25f-4d94-94c0-ce58471060f4" >
 
 
 ------------------------------------------------------------------------
