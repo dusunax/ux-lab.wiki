@@ -1,4 +1,4 @@
-# Stella's Archive - Development Log (from `1bbcfe4` to `HEAD`)
+# Development Log
 
 **Project:** Stella's Archive\
 **Date**: 2026-03-16 ~ 2026-03-18\
